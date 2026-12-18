@@ -1,7 +1,5 @@
 # K-mer Error Detection and Graph Cleaning
 
-**Project 16 · Introduction to Bioinformatics (Labs 8 and 10)**
-
 A sequencer never reads a genome perfectly. One wrong base in a read corrupts every k-mer that
 crosses it, and those false k-mers do not disappear when the reads are assembled: they become tips,
 bubbles and extra branches in the De Bruijn graph, and the genome falls apart into hundreds of short
